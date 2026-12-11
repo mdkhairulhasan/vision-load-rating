@@ -2,7 +2,7 @@
 
 **Experimental characterization, accuracy requirements, and decision risk**
 
-Research software accompanying the CES 6876 (Smart City Built Infrastructure), University of Central Florida, Fall 2026 final project by Md Khairul Hasan. This repository packages the final V3.1 Letter189 pipeline and the processed laboratory measurements used in the final report.
+Research software accompanying the CES 6876 (Smart City Built Infrastructure), University of Central Florida, Fall 2026 final project by myself.
 
 The pipeline tracks two AprilTags in single-camera images, estimates relative displacement, characterizes laboratory comparison errors, and propagates a fitted error model into diagnostic bridge load-rating scenarios. The project is exploratory research software, not a certified bridge assessment tool.
 
