@@ -1,0 +1,23 @@
+{
+  "frames_csv": "results/runs/A-4-55/DSLR/frames.csv",
+  "calib": "results/calib/DSLR55_4m_full.json",
+  "n_frames": 63,
+  "n_detected": 63,
+  "moving_edge_mm": 40.0,
+  "scale_mm_per_px_median": 0.3033404266607749,
+  "scale_mm_per_px_std": 0.0007737400136755935,
+  "fixed_edge_px_median": 131.86504825725697,
+  "moving_edge_px_median": 132.4663855762687,
+  "roll_deg_median": 2.85817713030878,
+  "scale_mode": "state",
+  "scale_source": "fixed",
+  "scale_span_between_states_pct": 0.8687720408226962,
+  "calibrated": true,
+  "synthetic": false,
+  "n_indexed": 63,
+  "n_planned": 63,
+  "n_usable": 63,
+  "min_tag_edge_px": 131.06861641872678,
+  "test": "A",
+  "cycles_without_zero": []
+}

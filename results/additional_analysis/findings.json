@@ -1,0 +1,399 @@
+{
+  "analysis": [
+    {
+      "run_id": "A-2-55",
+      "camera": "DSLR",
+      "setup": "DSLR55",
+      "pilot": false,
+      "test": "A",
+      "standoff_m": 2.0,
+      "lens_mm": 55,
+      "reference_source": "stack_mm",
+      "scale_mm_per_px": 0.15521470171685448,
+      "detection_rate": 1.0,
+      "usable_rate_all_indexed": 1.0,
+      "usable_rate_planned": 1.0,
+      "min_tag_edge_px": 256.72862573738314,
+      "calibrated": true,
+      "scale_source": "fixed",
+      "scale_mode": "state",
+      "synthetic": false,
+      "n_frames": 45,
+      "n_states": 15,
+      "bias_mm": 0.15553601919573218,
+      "rmse_mm": 0.2072584931984016,
+      "max_abs_err_mm": 0.36147186638615914,
+      "dof_frame": 30,
+      "sigma_frame_mm": 0.02168140315118446,
+      "dof_cycle": 10,
+      "sigma_cycle_mm": 0.12547542562833286,
+      "slope": 1.0214133670205303,
+      "intercept_mm": 0.026713203200226607,
+      "rel_bias": 0.021413367020530316,
+      "sigma_state_mm": 0.12995673792467705,
+      "n_state_means": 15,
+      "dof_state": 13,
+      "bias_px": 1.0020701484802892,
+      "rmse_px": 1.3353019456654716,
+      "max_abs_err_px": 2.3288506976971988,
+      "sigma_frame_px": 0.13968653040828616,
+      "sigma_cycle_px": 0.8083991029227853,
+      "sigma_state_px": 0.8372708028763056,
+      "intercept_px": 0.17210485156848948,
+      "per_cycle": {
+        "1": {
+          "bias_mm": 0.11113442688649162,
+          "rmse_mm": 0.1995662147037256
+        },
+        "2": {
+          "bias_mm": 0.11735698432533415,
+          "rmse_mm": 0.16978349049523395
+        },
+        "3": {
+          "bias_mm": 0.23811664637537072,
+          "rmse_mm": 0.245387736679519
+        }
+      },
+      "return_zero_rmse_mm": 0.14095293619445198,
+      "return_zero_mean_mm": -0.005388531368377901,
+      "reference_std_mm": null,
+      "n_retained_cycles": 3,
+      "excluded_cycles": [],
+      "zero_state_sigma_mm": 0.017824548662558237,
+      "lateral_rms_mm": 5.33324890496747,
+      "hom_rmse": 0.15738881306232874,
+      "lat_max": 14.1425351192853,
+      "moving_only": 0.1776464759196679,
+      "relative": 0.1645623472616307,
+      "scale_span": 0.4461214553880266,
+      "coverage": [
+        14,
+        12
+      ]
+    },
+    {
+      "run_id": "A-2-55",
+      "camera": "IPHONE",
+      "setup": "IPHONE5X",
+      "pilot": false,
+      "test": "A",
+      "standoff_m": 2.0,
+      "lens_mm": 55,
+      "reference_source": "stack_mm",
+      "scale_mm_per_px": 0.14536800300383065,
+      "detection_rate": 1.0,
+      "usable_rate_all_indexed": 1.0,
+      "usable_rate_planned": 1.0,
+      "min_tag_edge_px": 274.37554754192365,
+      "calibrated": true,
+      "scale_source": "fixed",
+      "scale_mode": "state",
+      "synthetic": false,
+      "n_frames": 45,
+      "n_states": 15,
+      "bias_mm": 0.008806612120046188,
+      "rmse_mm": 0.11470298379468764,
+      "max_abs_err_mm": 0.24882444584115504,
+      "dof_frame": 30,
+      "sigma_frame_mm": 0.014604874480995598,
+      "dof_cycle": 10,
+      "sigma_cycle_mm": 0.11873776867554223,
+      "slope": 0.9965807150067836,
+      "intercept_mm": 0.029377030639241172,
+      "rel_bias": -0.0034192849932164204,
+      "sigma_state_mm": 0.12171732777248183,
+      "n_state_means": 15,
+      "dof_state": 13,
+      "bias_px": 0.06058150306855437,
+      "rmse_px": 0.7890524835211848,
+      "max_abs_err_px": 1.7116864832668723,
+      "sigma_frame_px": 0.10046828861376557,
+      "sigma_cycle_px": 0.8168081436216285,
+      "sigma_state_px": 0.8373048075048153,
+      "intercept_px": 0.20208732342885005,
+      "per_cycle": {
+        "1": {
+          "bias_mm": 0.007379774775915641,
+          "rmse_mm": 0.12384373898493214
+        },
+        "2": {
+          "bias_mm": -0.053003972468097856,
+          "rmse_mm": 0.1110166373608367
+        },
+        "3": {
+          "bias_mm": 0.07204403405232078,
+          "rmse_mm": 0.10866626899612228
+        }
+      },
+      "return_zero_rmse_mm": 0.14955675266546245,
+      "return_zero_mean_mm": 0.029614686934608406,
+      "reference_std_mm": null,
+      "n_retained_cycles": 3,
+      "excluded_cycles": [],
+      "zero_state_sigma_mm": 0.010566327830250681,
+      "lateral_rms_mm": 5.277474630980142,
+      "hom_rmse": 0.10936761790449434,
+      "lat_max": 13.987370754089866,
+      "moving_only": 0.25396840826385414,
+      "relative": 0.12262424944467237,
+      "scale_span": 0.32238733520042473,
+      "coverage": [
+        14,
+        13
+      ]
+    },
+    {
+      "run_id": "A-4-55",
+      "camera": "DSLR",
+      "setup": "DSLR55",
+      "pilot": false,
+      "test": "A",
+      "standoff_m": 4.0,
+      "lens_mm": 55,
+      "reference_source": "stack_mm",
+      "scale_mm_per_px": 0.3033404266607749,
+      "detection_rate": 1.0,
+      "usable_rate_all_indexed": 1.0,
+      "usable_rate_planned": 1.0,
+      "min_tag_edge_px": 131.06861641872678,
+      "calibrated": true,
+      "scale_source": "fixed",
+      "scale_mode": "state",
+      "synthetic": false,
+      "n_frames": 45,
+      "n_states": 15,
+      "bias_mm": 0.03689989209140146,
+      "rmse_mm": 0.14588513541466439,
+      "max_abs_err_mm": 0.32020237166027066,
+      "dof_frame": 30,
+      "sigma_frame_mm": 0.05325930064782607,
+      "dof_cycle": 10,
+      "sigma_cycle_mm": 0.14616471246670998,
+      "slope": 1.004684642002267,
+      "intercept_mm": 0.008717085805766496,
+      "rel_bias": 0.0046846420022670365,
+      "sigma_state_mm": 0.14350265718788627,
+      "n_state_means": 15,
+      "dof_state": 13,
+      "bias_px": 0.12164515128300571,
+      "rmse_px": 0.4809287605367797,
+      "max_abs_err_px": 1.0555875297767432,
+      "sigma_frame_px": 0.17557600625183356,
+      "sigma_cycle_px": 0.48185042157327007,
+      "sigma_state_px": 0.4730746203781307,
+      "intercept_px": 0.028736973511001223,
+      "per_cycle": {
+        "1": {
+          "bias_mm": -0.07414418234848985,
+          "rmse_mm": 0.11930374629903452
+        },
+        "2": {
+          "bias_mm": 0.046814679808477734,
+          "rmse_mm": 0.10947454803150153
+        },
+        "3": {
+          "bias_mm": 0.13802917881421647,
+          "rmse_mm": 0.19398287980432444
+        }
+      },
+      "return_zero_rmse_mm": 0.10802455889464306,
+      "return_zero_mean_mm": -0.04259483166028837,
+      "reference_std_mm": null,
+      "n_retained_cycles": 3,
+      "excluded_cycles": [],
+      "zero_state_sigma_mm": 0.06464342785502829,
+      "lateral_rms_mm": 10.678745131169848,
+      "hom_rmse": 0.18557339484733296,
+      "lat_max": 24.60643410621809,
+      "moving_only": 0.22426515053013882,
+      "relative": 0.14978648872300857,
+      "scale_span": 0.8687720408226962,
+      "coverage": [
+        15,
+        15
+      ]
+    },
+    {
+      "run_id": "A-4-55",
+      "camera": "IPHONE",
+      "setup": "IPHONE5X",
+      "pilot": false,
+      "test": "A",
+      "standoff_m": 4.0,
+      "lens_mm": 55,
+      "reference_source": "stack_mm",
+      "scale_mm_per_px": 0.28209418502839423,
+      "detection_rate": 1.0,
+      "usable_rate_all_indexed": 1.0,
+      "usable_rate_planned": 1.0,
+      "min_tag_edge_px": 140.63476156950725,
+      "calibrated": true,
+      "scale_source": "fixed",
+      "scale_mode": "state",
+      "synthetic": false,
+      "n_frames": 45,
+      "n_states": 15,
+      "bias_mm": -0.034611478234294106,
+      "rmse_mm": 0.15379416158073597,
+      "max_abs_err_mm": 0.3427044722108423,
+      "dof_frame": 30,
+      "sigma_frame_mm": 0.03304541657898256,
+      "dof_cycle": 10,
+      "sigma_cycle_mm": 0.16715127579662603,
+      "slope": 0.9885283882785779,
+      "intercept_mm": 0.034401737881782635,
+      "rel_bias": -0.011471611721422081,
+      "sigma_state_mm": 0.15429238211650326,
+      "n_state_means": 15,
+      "dof_state": 13,
+      "bias_px": -0.12269475966266473,
+      "rmse_px": 0.5451872805008575,
+      "max_abs_err_px": 1.2148583359715386,
+      "sigma_frame_px": 0.11714320369863833,
+      "sigma_cycle_px": 0.5925371194014559,
+      "sigma_state_px": 0.5469534301140342,
+      "intercept_px": 0.12195124787247891,
+      "per_cycle": {
+        "1": {
+          "bias_mm": -0.19229154178373112,
+          "rmse_mm": 0.21508153844637976
+        },
+        "2": {
+          "bias_mm": 0.01213952855617224,
+          "rmse_mm": 0.0838838834891903
+        },
+        "3": {
+          "bias_mm": 0.07631757852467655,
+          "rmse_mm": 0.13289604327923013
+        }
+      },
+      "return_zero_rmse_mm": 0.20263841068074395,
+      "return_zero_mean_mm": -0.005901510347365909,
+      "reference_std_mm": null,
+      "n_retained_cycles": 3,
+      "excluded_cycles": [],
+      "zero_state_sigma_mm": 0.029152158356613358,
+      "lateral_rms_mm": 10.428764322443715,
+      "hom_rmse": 0.15053462212620394,
+      "lat_max": 23.90383752458833,
+      "moving_only": 0.3352548286105123,
+      "relative": 0.1445872725680554,
+      "scale_span": 0.9398188435793653,
+      "coverage": [
+        15,
+        14
+      ]
+    }
+  ],
+  "prob": {
+    "representative": [
+      [
+        0.97865,
+        0.9997,
+        1.0
+      ],
+      [
+        0.99395,
+        1.0,
+        1.0
+      ],
+      [
+        0.81065,
+        0.97865,
+        0.99995
+      ],
+      [
+        0.86505,
+        0.99395,
+        1.0
+      ]
+    ],
+    "worst_sensitivity": [
+      [
+        0.8796,
+        0.9795,
+        0.9977
+      ],
+      [
+        0.95165,
+        0.9989,
+        1.0
+      ],
+      [
+        0.6223,
+        0.8796,
+        0.9894
+      ],
+      [
+        0.7004,
+        0.95165,
+        1.0
+      ]
+    ]
+  },
+  "risk": [
+    [
+      0.05595,
+      0.30295000000000005
+    ],
+    [
+      0.13225,
+      0.08484999999999998
+    ],
+    [
+      0.1804,
+      0.40959999999999996
+    ],
+    [
+      0.2547,
+      0.2692
+    ]
+  ],
+  "testb": [
+    {
+      "state": 0,
+      "nominal_mm": 0.0,
+      "disp_mm": 0.0
+    },
+    {
+      "state": 1,
+      "nominal_mm": 2.0,
+      "disp_mm": 0.997167688689954
+    },
+    {
+      "state": 2,
+      "nominal_mm": 4.0,
+      "disp_mm": 2.956357317387708
+    },
+    {
+      "state": 3,
+      "nominal_mm": 6.0,
+      "disp_mm": 5.193522652103063
+    },
+    {
+      "state": 4,
+      "nominal_mm": 8.0,
+      "disp_mm": 6.946848741956705
+    },
+    {
+      "state": 5,
+      "nominal_mm": 10.0,
+      "disp_mm": 9.363143029681172
+    },
+    {
+      "state": 6,
+      "nominal_mm": 0.0,
+      "disp_mm": 0.3704925459575925
+    }
+  ],
+  "paired": [
+    [
+      0.14672940707568555,
+      0.16691398402260507
+    ],
+    [
+      0.07151137032569599,
+      0.10008367600370446
+    ]
+  ]
+}

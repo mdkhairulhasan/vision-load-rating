@@ -1,0 +1,6 @@
+# Sufficient to reproduce numerical results from processed data.
+numpy==2.3.5
+pandas==2.2.3
+matplotlib==3.10.8
+PyYAML==6.0.3
+Pillow==12.3.0

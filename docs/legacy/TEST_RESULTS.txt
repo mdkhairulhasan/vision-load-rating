@@ -1,0 +1,32 @@
+V3.1 (55 mm) UPDATE VERIFICATION
+
+Python 3.13.5, OpenCV 4.13.0, NumPy 2.3.5, pandas 2.2.3
+Compilation: PASS. Regression tests: 20/20 PASS.
+New regression tests cover 55 mm EXIF acceptance/rejection, camera/run identity, nominal scale, preserved iPhone/250 mm focal checks, rejection of legacy 60 mm identifiers, and paired mm/px metrics.
+The full synthetic end-to-end and CLI smoke tests have been updated to 55 mm but were not rerun for this revision. Original V3 results are in TEST_RESULTS_V3_ORIGINAL.txt; they are not new verification. RAW decoding on actual CR2/DNG and Windows execution are not verified here (rawpy and ExifRead unavailable). No real experiment is certified by these tests.
+
+test_55mm_setup (__main__.Regression.test_55mm_setup) ... ok
+test_additive_error_and_weighted_dof (__main__.Regression.test_additive_error_and_weighted_dof) ... ok
+test_additive_spread_lowers_probability (__main__.Regression.test_additive_spread_lowers_probability) ... ok
+test_calibration_rejects_bad_rms_view_count_identity (__main__.Regression.test_calibration_rejects_bad_rms_view_count_identity) ... ok
+test_corrupted_image_recoverable (__main__.Regression.test_corrupted_image_recoverable) ... ok
+test_exif_keeps_valid_focal_when_time_missing (__main__.Regression.test_exif_keeps_valid_focal_when_time_missing) ... ok
+test_extra_reference_sensitivity (__main__.Regression.test_extra_reference_sensitivity) ... ok
+test_identity_mismatch (__main__.Regression.test_identity_mismatch) ... ok
+test_invalid_not_decision_flip (__main__.Regression.test_invalid_not_decision_flip) ... ok
+test_log_rejects_missing_boundary_and_row (__main__.Regression.test_log_rejects_missing_boundary_and_row) ... ok
+test_metadata_wrong_lens_missing_and_model (__main__.Regression.test_metadata_wrong_lens_missing_and_model) ... ok
+test_min_calibration_views (__main__.Regression.test_min_calibration_views) ... ok
+test_nominal_or_measured_plates_alone_not_ground_truth (__main__.Regression.test_nominal_or_measured_plates_alone_not_ground_truth) ... ok
+test_nonmonotonic_grid (__main__.Regression.test_nonmonotonic_grid) ... ok
+test_normal_offset_not_depth_difference (__main__.Regression.test_normal_offset_not_depth_difference) ... ok
+test_paired_mm_vs_px (__main__.Regression.test_paired_mm_vs_px) ... ok
+test_paired_uses_only_common_loading_states (__main__.Regression.test_paired_uses_only_common_loading_states) ... ok
+test_pooled_rmse (__main__.Regression.test_pooled_rmse) ... ok
+test_reference_baseline_and_duplicates (__main__.Regression.test_reference_baseline_and_duplicates) ... ok
+test_worst_sensitivity (__main__.Regression.test_worst_sensitivity) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.241s
+
+OK

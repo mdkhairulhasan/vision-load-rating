@@ -1,0 +1,8 @@
+file,path,time,time_source,focal_mm,model,use,note,cycle,state,nominal_mm,metadata_override
+C1 1.CR2,data/runs/B-2-55/DSLR/C1 1.CR2,1796405790.9,exiftool,55.0,Canon EOS 60D,1,,1,0,0.0,False
+C1 2.CR2,data/runs/B-2-55/DSLR/C1 2.CR2,1796405849.3,exiftool,55.0,Canon EOS 60D,1,,1,1,2.0,False
+C1 3.CR2,data/runs/B-2-55/DSLR/C1 3.CR2,1796405902.75,exiftool,55.0,Canon EOS 60D,1,,1,2,4.0,False
+C1 4.CR2,data/runs/B-2-55/DSLR/C1 4.CR2,1796405967.9,exiftool,55.0,Canon EOS 60D,1,,1,3,6.0,False
+C1 5.CR2,data/runs/B-2-55/DSLR/C1 5.CR2,1796406022.55,exiftool,55.0,Canon EOS 60D,1,,1,4,8.0,False
+C1 6.CR2,data/runs/B-2-55/DSLR/C1 6.CR2,1796406091.0,exiftool,55.0,Canon EOS 60D,1,,1,5,10.0,False
+C1 7.CR2,data/runs/B-2-55/DSLR/C1 7.CR2,1796406137.44,exiftool,55.0,Canon EOS 60D,1,,1,6,0.0,False

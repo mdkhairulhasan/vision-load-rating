@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite the associated study and this repository version."
+title: "Vision-Based Displacement Measurement for Diagnostic Bridge Load Rating"
+type: software
+authors:
+  - given-names: "Md Khairul"
+    family-names: "Hasan"
+version: "3.1-final-study"
+keywords:
+  - structural health monitoring
+  - photogrammetry
+  - AprilTag
+  - diagnostic bridge load rating
+  - uncertainty propagation

@@ -1,0 +1,24 @@
+{
+  "image": "B-2-55_DSLR.CR2",
+  "calib": "DSLR55_2m_full.json",
+  "board": {
+    "name": "A6",
+    "paper": "A6",
+    "squares_x": 7,
+    "squares_y": 5,
+    "square_mm": 18.0,
+    "marker_mm": 13.5
+  },
+  "mode": "board",
+  "n_points": 24,
+  "reprojection_rms_px": 0.6940868591554764,
+  "distance_mm": 1935.4088284527318,
+  "depth_mm": 1925.3723095101052,
+  "mm_per_px": 0.14947590534520583,
+  "tilt_std_deg": 0.592067465870824,
+  "tilt_deg": 9.702999401083641,
+  "yaw_deg": 4.014516706532347,
+  "pitch_deg": 8.862215477213683,
+  "cos_scale_error_pct": 1.4305352583838138,
+  "tilt_pass": true
+}

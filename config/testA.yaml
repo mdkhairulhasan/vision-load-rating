@@ -1,0 +1,105 @@
+# PRELIMINARY VALIDATION ONLY: provisional RMS threshold, not a certified accuracy limit.
+# =====================================================================
+# Project configuration: CES 6876 camera displacement accuracy tests
+# Edit the values marked FILL IN after measuring in the lab.
+# All lengths in mm unless stated.
+# =====================================================================
+
+tags:
+  family: tag36h11
+  moving_id: 0            # on the spacer block (Test A) or hanging from the bar (Test B)
+  fixed_id: 1             # on the stand on the UTM base
+  print_edge_mm: 40.0     # black-square edge used when printing (00_make_targets.py)
+  edge_mm:                # FILL IN: caliper-measured black-square edge (average of 4 sides)
+    0: 40.00
+    1: 40.00
+  moving_edge_by_test:    # optional: edge of the moving-tag copy used in each test, if you printed
+    A: null               #   ID 0 twice (Test A holder and Test B saddle) and the copies differ
+    B: null
+
+detection:
+  backend: opencv         # opencv (default) | pupil (needs pupil-apriltags)
+  corner_refinement: subpix
+  subpix_win: 5
+  edge_refine: true       # fit the 4 outer edges; keeps the scale unbiased
+  decimate: 1.0
+
+raw:
+  gamma: linear           # linear keeps edge midpoints unbiased; use the same for calibration and tracking
+  use_camera_wb: true
+
+# ChArUco boards with the AprilTag 36h11 dictionary. After printing, measure one square
+# with the caliper and correct square_mm / marker_mm if the printer scaled the page.
+boards:
+  A6: {paper: A6, squares_x: 7,  squares_y: 5, square_mm: 18.0, marker_mm: 13.5}
+  Letter: {paper: LETTER, squares_x: 11, squares_y: 8, square_mm: 24.0, marker_mm: 18.0}
+  # Existing measured print only: nominal detector layout; physical coordinates scaled in X/Y.
+  Letter189: {paper: LETTER, squares_x: 11, squares_y: 8, square_mm: 24.0, marker_mm: 18.0, measured_width_mm: 264.0, measured_height_mm: 189.0}
+  A4: {paper: A4, squares_x: 11, squares_y: 8, square_mm: 24.0, marker_mm: 18.0}
+  A3: {paper: A3, squares_x: 11, squares_y: 8, square_mm: 34.0, marker_mm: 25.5}
+
+calibration:
+  max_rms_px: 1.0
+  min_views: 12
+
+pose:
+  max_tilt_deg: 10.0
+
+cameras:                  # nominal values, used for initial guesses and the Monte Carlo
+  DSLR250:  {pixel_um: 4.30, focal_mm: 250.0}
+  DSLR55:   {pixel_um: 4.30, focal_mm: 55.0, focal_tol_mm: 0.5}
+  IPHONE5X: {pixel_um: 1.12, focal_mm: 15.66}
+
+iphone:
+  focal_mm: 15.66         # EXIF focal length of the 5x camera
+  focal_tol_mm: 0.3       # frames outside this are flagged (phone switched camera)
+  require_focal_exif: true  # stop if phone frames carry no focal length (cannot prove the 5x module)
+
+dslr:
+  focal_jump_mm: 2.0      # absolute tolerance around intended DSLR focal length (not the run median)
+
+grouping:
+  method: log             # log is production default; time/count are reviewed alternatives
+  gap_s: 15               # a pause longer than this starts a new state
+  frames_per_state: 3
+  states_per_cycle: 7
+  cycles: 3               # retained cycles after a separate unrecorded conditioning cycle
+  pilot_cycles: 3
+  nominal_mm: [0, 2, 4, 6, 8, 10, 0]
+  strict: true            # stop if the group count or frames per state is not exactly as expected
+                          # best: type the first file name of every state into reference.csv
+                          # (columns first_DSLR / first_IPHONE); grouping then follows the log sheet
+
+analysis:
+  exclude_cycles: []      # conditioning is unrecorded; if recorded, set cycles: 4 and exclude_cycles: [1]
+  scale_source: fixed     # fixed | moving | homography (experimental comparison)
+  reference_std_mm: null  # FILL IN standard uncertainty of reference displacement, not instrument resolution
+  min_baseline_frames: 2
+  scale_mode: state       # state: median mm/px per state, using scale_source | run: one value per run | frame
+
+test_a:
+  plates_mm: [2.00, 2.00, 2.00, 2.00, 2.00]   # FILL IN: caliper thickness (avg of 4 spots), removal order
+  plates_measured: false  # measured plate thicknesses are a cross-check only; always fill reference.csv
+
+beam:                     # Test B specimen (FILL IN measured b and h)
+  E_MPa: 69000
+  b_mm: 30.0
+  h_mm: 5.0
+  L_mm: 460.0
+
+monte_carlo:
+  RF_C: 0.71              # Eustis bridge (Goslin and Davids 2014)
+  K_b: 0.5
+  R_true: 2.221           # 195 / 87.8
+  tolerance: 0.05         # +-5% on the rating
+  p_target: 0.95
+  n_sim: 20000
+  deflections_mm: [5, 10, 25]
+  standoff_min_m: 1.0
+  standoff_max_m: 40.0
+  standoff_step_m: 0.25
+  seed: 1
+  test: A                 # use Test A errors for simulation; Test B is a single-cycle demonstration
+  min_validated_tag_px: null # optional independently validated minimum tag width; null uses measured run minimum
+  sigma_mode: max         # max: worst standoff's scatter (conservative) | pooled: dof-weighted pooled scatter
+  bias_mode: sample       # sample: relative bias drawn per simulated test from its run-to-run spread | fixed

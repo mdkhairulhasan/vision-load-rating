@@ -1,0 +1,8 @@
+file,path,time,time_source,focal_mm,model,use,note,cycle,state,nominal_mm,metadata_override
+C1 1.DNG,data/runs/B-2-55/IPHONE/C1 1.DNG,1796448504.698,exiftool,15.65999985,iPhone 16 Pro,1,,1,0,0.0,False
+C1 2.DNG,data/runs/B-2-55/IPHONE/C1 2.DNG,1796448542.682,exiftool,15.65999985,iPhone 16 Pro,1,,1,1,2.0,False
+C1 3.DNG,data/runs/B-2-55/IPHONE/C1 3.DNG,1796448597.922,exiftool,15.65999985,iPhone 16 Pro,1,,1,2,4.0,False
+C1 4.DNG,data/runs/B-2-55/IPHONE/C1 4.DNG,1796448662.852,exiftool,15.65999985,iPhone 16 Pro,1,,1,3,6.0,False
+C1 5.DNG,data/runs/B-2-55/IPHONE/C1 5.DNG,1796448715.895,exiftool,15.65999985,iPhone 16 Pro,1,,1,4,8.0,False
+C1 6.DNG,data/runs/B-2-55/IPHONE/C1 6.DNG,1796448786.806,exiftool,15.65999985,iPhone 16 Pro,1,,1,5,10.0,False
+C1 7.DNG,data/runs/B-2-55/IPHONE/C1 7.DNG,1796448828.621,exiftool,15.65999985,iPhone 16 Pro,1,,1,6,0.0,False

@@ -1,0 +1,25 @@
+scenario,configuration,delta_mm,p_within
+representative,Canon 2 m,5,0.97865
+representative,Canon 2 m,10,0.9997
+representative,Canon 2 m,25,1.0
+representative,iPhone 2 m,5,0.99395
+representative,iPhone 2 m,10,1.0
+representative,iPhone 2 m,25,1.0
+representative,Canon 4 m,5,0.81065
+representative,Canon 4 m,10,0.97865
+representative,Canon 4 m,25,0.99995
+representative,iPhone 4 m,5,0.86505
+representative,iPhone 4 m,10,0.99395
+representative,iPhone 4 m,25,1.0
+worst_sensitivity,Canon 2 m,5,0.8796
+worst_sensitivity,Canon 2 m,10,0.9795
+worst_sensitivity,Canon 2 m,25,0.9977
+worst_sensitivity,iPhone 2 m,5,0.95165
+worst_sensitivity,iPhone 2 m,10,0.9989
+worst_sensitivity,iPhone 2 m,25,1.0
+worst_sensitivity,Canon 4 m,5,0.6223
+worst_sensitivity,Canon 4 m,10,0.8796
+worst_sensitivity,Canon 4 m,25,0.9894
+worst_sensitivity,iPhone 4 m,5,0.7004
+worst_sensitivity,iPhone 4 m,10,0.95165
+worst_sensitivity,iPhone 4 m,25,1.0

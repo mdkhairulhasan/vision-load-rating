@@ -1,0 +1,23 @@
+{
+  "frames_csv": "results/runs/A-4-55/IPHONE/frames.csv",
+  "calib": "results/calib/IPHONE5X_4m_full.json",
+  "n_frames": 63,
+  "n_detected": 63,
+  "moving_edge_mm": 40.0,
+  "scale_mm_per_px_median": 0.28209418502839423,
+  "scale_mm_per_px_std": 0.0005280541079017999,
+  "fixed_edge_px_median": 141.79661305664203,
+  "moving_edge_px_median": 141.98207890165997,
+  "roll_deg_median": 1.6423035060398836,
+  "scale_mode": "state",
+  "scale_source": "fixed",
+  "scale_span_between_states_pct": 0.9398188435793653,
+  "calibrated": true,
+  "synthetic": false,
+  "n_indexed": 63,
+  "n_planned": 63,
+  "n_usable": 63,
+  "min_tag_edge_px": 140.63476156950725,
+  "test": "A",
+  "cycles_without_zero": []
+}

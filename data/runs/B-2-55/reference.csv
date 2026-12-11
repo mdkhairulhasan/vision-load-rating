@@ -1,0 +1,8 @@
+cycle,state,nominal_mm,gauge_mm,gap_mm,crosshead_mm,load_N,temp_C,first_DSLR,first_IPHONE
+1,0,0,,,,,,C1 1.CR2,C1 1.DNG
+1,1,2,,,,,,C1 2.CR2,C1 2.DNG
+1,2,4,,,,,,C1 3.CR2,C1 3.DNG
+1,3,6,,,,,,C1 4.CR2,C1 4.DNG
+1,4,8,,,,,,C1 5.CR2,C1 5.DNG
+1,5,10,,,,,,C1 6.CR2,C1 6.DNG
+1,6,0,,,,,,C1 7.CR2,C1 7.DNG

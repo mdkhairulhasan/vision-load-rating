@@ -1,0 +1,24 @@
+{
+  "image": "B-2-55_IPHONE.DNG",
+  "calib": "IPHONE5X_2m_full.json",
+  "board": {
+    "name": "A6",
+    "paper": "A6",
+    "squares_x": 7,
+    "squares_y": 5,
+    "square_mm": 18.0,
+    "marker_mm": 13.5
+  },
+  "mode": "board",
+  "n_points": 24,
+  "reprojection_rms_px": 0.5726712163905542,
+  "distance_mm": 2037.587373228165,
+  "depth_mm": 2026.7482233697185,
+  "mm_per_px": 0.14423818173359831,
+  "tilt_std_deg": 0.34416109103630205,
+  "tilt_deg": 11.911644116195944,
+  "yaw_deg": 2.7737854502725674,
+  "pitch_deg": 11.601952481661009,
+  "cos_scale_error_pct": 2.153294160341035,
+  "tilt_pass": true
+}

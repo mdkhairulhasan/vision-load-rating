@@ -1,0 +1,61 @@
+CES 6876 | V3.1 measured Letter board update (264 x 189 mm)
+
+INSTALL: Extract this PATCH ZIP into your existing camera_pipeline_v3_55mm
+folder (the folder containing scripts, vdm, config and data). Allow overwrite
+of the supplied Python files only. The patch does NOT replace config files,
+photos, previous results or your virtual environment. Back up modified files
+if you have edited them yourself. A complete updated ZIP is also available.
+
+In config/trial.yaml AND config/project.yaml, add this new entry under boards:
+(two spaces before Letter189; retain existing Letter entry):
+
+  Letter189: {paper: LETTER, squares_x: 11, squares_y: 8, square_mm: 24.0, marker_mm: 18.0, measured_width_mm: 264.0, measured_height_mm: 189.0}
+
+Full ZIP already contains that entry. For the existing measured print only,
+use --board Letter189. Do not use it for a newly printed board unless its
+measured geometry matches. Letter189 is skipped when generating printable
+boards. The nominal marker layout is unchanged for detection; matched object
+points are scaled X=1 and Y=0.984375 before fitting. The calibration JSON
+and pose JSON record both measured dimensions. Other board definitions are
+unchanged. The model assumes uniform anisotropic scaling and flatness;
+it cannot correct wrinkles, local distortion, measurement errors or shear.
+
+RUN FROM EXISTING PROJECT ROOT IN VS CODE POWERSHELL (venv activated):
+
+# Strict comparison (same Trial 4 photographs, full model, 0.3 px limit):
+python scripts/02_calibrate.py data/calib/IPHONE5X_2m --board Letter189 --camera IPHONE5X --model full --out results/calib/IPHONE5X_2m_Letter189.json
+
+# Preliminary comparison (1.0 px limit if trial.yaml unchanged):
+python scripts/02_calibrate.py data/calib/IPHONE5X_2m --board Letter189 --camera IPHONE5X --model full --config config/trial.yaml --out results/calib/IPHONE5X_2m_Letter189_trial.json
+
+# Optional constrained model, same data, separate output:
+python scripts/02_calibrate.py data/calib/IPHONE5X_2m --board Letter189 --camera IPHONE5X --model tele --config config/trial.yaml --out results/calib/IPHONE5X_2m_Letter189_tele_trial.json
+
+# Pose check ONLY after trial intrinsic PASS; use photo of same measured print:
+python scripts/03_check_pose.py data/pose/IPHONE5X_2m.DNG --calib results/calib/IPHONE5X_2m_Letter189_trial.json --board Letter189 --config config/trial.yaml --out results/pose/IPHONE5X_2m_Letter189_trial.json
+
+# Canon 55 mm using same physical print, if confirmed measurements:
+python scripts/02_calibrate.py data/calib/DSLR55_2m --board Letter189 --camera DSLR55 --model full --config config/trial.yaml --out results/calib/DSLR55_2m_Letter189_trial.json
+python scripts/03_check_pose.py data/pose/DSLR55_2m.CR2 --calib results/calib/DSLR55_2m_Letter189_trial.json --board Letter189 --config config/trial.yaml --out results/pose/DSLR55_2m_Letter189_trial.json
+
+# Check output and view plot:
+Get-Content results/calib/IPHONE5X_2m_Letter189.json
+explorer results\calib
+
+# Optional regression checks:
+python tests/test_letter189.py
+python tests/regression_v3.py
+
+Baseline comparison: Trial 4 full RMS 0.676885904232457 px, 20 views,
+IMG_1692.DNG through IMG_1711.DNG. Keep the same photos, RAW settings,
+model and view rejection settings. The corrected run may or may not improve
+RMS; compare focal lengths and per-view errors, not only PASS status.
+Do not relax the original threshold simply to obtain PASS.
+
+Verification here: 3 new synthetic geometry tests passed, 20 existing
+regression tests passed. Known-truth simulated projected points: nominal
+board RMS 0.424014 px vs corrected 0.000065 px (no image noise; not a
+prediction for Trial 4). A compressed synthetic board image detected all
+70 corners with correct physical XY mapping. Pose recovery also tested.
+No actual Trial 4 DNG files available here; rawpy unavailable in this
+runtime. No real RAW calibration or complete synthetic end-to-end rerun.

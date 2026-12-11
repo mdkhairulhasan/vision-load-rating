@@ -1,0 +1,62 @@
+{
+  "run_id": "A-2-55",
+  "camera": "DSLR",
+  "setup": "DSLR55",
+  "pilot": false,
+  "test": "A",
+  "standoff_m": 2.0,
+  "lens_mm": 55,
+  "reference_source": "stack_mm",
+  "scale_mm_per_px": 0.15521470171685448,
+  "detection_rate": 1.0,
+  "usable_rate_all_indexed": 1.0,
+  "usable_rate_planned": 1.0,
+  "min_tag_edge_px": 256.72862573738314,
+  "calibrated": true,
+  "scale_source": "fixed",
+  "scale_mode": "state",
+  "synthetic": false,
+  "n_frames": 45,
+  "n_states": 15,
+  "bias_mm": 0.15553601919573218,
+  "rmse_mm": 0.2072584931984016,
+  "max_abs_err_mm": 0.36147186638615914,
+  "dof_frame": 30,
+  "sigma_frame_mm": 0.02168140315118446,
+  "dof_cycle": 10,
+  "sigma_cycle_mm": 0.12547542562833286,
+  "slope": 1.0214133670205303,
+  "intercept_mm": 0.026713203200226607,
+  "rel_bias": 0.021413367020530316,
+  "sigma_state_mm": 0.12995673792467705,
+  "n_state_means": 15,
+  "dof_state": 13,
+  "bias_px": 1.0020701484802892,
+  "rmse_px": 1.3353019456654716,
+  "max_abs_err_px": 2.3288506976971988,
+  "sigma_frame_px": 0.13968653040828616,
+  "sigma_cycle_px": 0.8083991029227853,
+  "sigma_state_px": 0.8372708028763056,
+  "intercept_px": 0.17210485156848948,
+  "per_cycle": {
+    "1": {
+      "bias_mm": 0.11113442688649162,
+      "rmse_mm": 0.1995662147037256
+    },
+    "2": {
+      "bias_mm": 0.11735698432533415,
+      "rmse_mm": 0.16978349049523395
+    },
+    "3": {
+      "bias_mm": 0.23811664637537072,
+      "rmse_mm": 0.245387736679519
+    }
+  },
+  "return_zero_rmse_mm": 0.14095293619445198,
+  "return_zero_mean_mm": -0.005388531368377901,
+  "reference_std_mm": null,
+  "n_retained_cycles": 3,
+  "excluded_cycles": [],
+  "zero_state_sigma_mm": 0.017824548662558237,
+  "lateral_rms_mm": 5.33324890496747
+}

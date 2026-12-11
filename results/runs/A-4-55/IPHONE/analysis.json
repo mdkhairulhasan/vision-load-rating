@@ -1,0 +1,62 @@
+{
+  "run_id": "A-4-55",
+  "camera": "IPHONE",
+  "setup": "IPHONE5X",
+  "pilot": false,
+  "test": "A",
+  "standoff_m": 4.0,
+  "lens_mm": 55,
+  "reference_source": "stack_mm",
+  "scale_mm_per_px": 0.28209418502839423,
+  "detection_rate": 1.0,
+  "usable_rate_all_indexed": 1.0,
+  "usable_rate_planned": 1.0,
+  "min_tag_edge_px": 140.63476156950725,
+  "calibrated": true,
+  "scale_source": "fixed",
+  "scale_mode": "state",
+  "synthetic": false,
+  "n_frames": 45,
+  "n_states": 15,
+  "bias_mm": -0.034611478234294106,
+  "rmse_mm": 0.15379416158073597,
+  "max_abs_err_mm": 0.3427044722108423,
+  "dof_frame": 30,
+  "sigma_frame_mm": 0.03304541657898256,
+  "dof_cycle": 10,
+  "sigma_cycle_mm": 0.16715127579662603,
+  "slope": 0.9885283882785779,
+  "intercept_mm": 0.034401737881782635,
+  "rel_bias": -0.011471611721422081,
+  "sigma_state_mm": 0.15429238211650326,
+  "n_state_means": 15,
+  "dof_state": 13,
+  "bias_px": -0.12269475966266473,
+  "rmse_px": 0.5451872805008575,
+  "max_abs_err_px": 1.2148583359715386,
+  "sigma_frame_px": 0.11714320369863833,
+  "sigma_cycle_px": 0.5925371194014559,
+  "sigma_state_px": 0.5469534301140342,
+  "intercept_px": 0.12195124787247891,
+  "per_cycle": {
+    "1": {
+      "bias_mm": -0.19229154178373112,
+      "rmse_mm": 0.21508153844637976
+    },
+    "2": {
+      "bias_mm": 0.01213952855617224,
+      "rmse_mm": 0.0838838834891903
+    },
+    "3": {
+      "bias_mm": 0.07631757852467655,
+      "rmse_mm": 0.13289604327923013
+    }
+  },
+  "return_zero_rmse_mm": 0.20263841068074395,
+  "return_zero_mean_mm": -0.005901510347365909,
+  "reference_std_mm": null,
+  "n_retained_cycles": 3,
+  "excluded_cycles": [],
+  "zero_state_sigma_mm": 0.029152158356613358,
+  "lateral_rms_mm": 10.428764322443715
+}

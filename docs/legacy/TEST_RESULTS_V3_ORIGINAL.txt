@@ -1,0 +1,97 @@
+V3 VERIFICATION REPORT
+
+Actual environment: 3.13.5, OpenCV 4.13.0, NumPy 2.3.5, pandas 2.2.3, matplotlib 3.10.8, PyYAML 6.0.3, Pillow 12.3.0.
+Synthetic PNG tests only. The installed cv2 distribution in this environment is OpenCV Python 4.13.0.92; the requirements specify the contrib wheel of that version. The separate fresh installation, Windows, real CR2/ProRAW, rawpy and ExifRead packages have not been tested here. The EXIF fallback unit test mocks ExifTool output.
+
+Results: 24/24 supplied synthetic checks, 18/18 new regression unit tests, 5/5 additional CLI smoke checks. Full self-test was executed during development; final edits were followed by targeted regression and CLI smoke tests, and a compilation check. The original synthetic image files and numerical results generated during tests are excluded from this archive to avoid mixing synthetic and laboratory data. These checks do not certify real camera accuracy or the absence of all software bugs.
+
+=== SYNTHETIC END-TO-END SELFTEST ===
+1. Calibration
+  ran 02_calibrate.py (12.4 s)
+  [PASS] calibration RMS: 0.043 px
+  [PASS] focal length: 2199.7 vs 2200.0 px
+  [PASS] principal point: (811.8, 590.1) vs (812, 590)
+  [PASS] distortion model: max correction difference at frame corners 0.027 px
+2. Pose / tilt check
+  ran 03_check_pose.py (2.8 s)
+  [PASS] tilt from board: 1.34 +- 0.03 vs 1.34 deg
+  [PASS] depth from board: 2004 mm vs ~2000 mm
+3. Tracking (synthetic Test A run)
+  ran 04_index_frames.py (1.0 s)
+  ran 05_track.py (1.7 s)
+  ran 06_analyze_run.py (1.9 s)
+  [PASS] detection: 100% of frames
+  [PASS] scale: 0.3332 mm/px vs ~0.3333 (depth set by tilt)
+  [PASS] bias: -5.07 um = -0.015 px
+  [PASS] RMSE: 10.55 um = 0.032 px
+  [PASS] relative bias (slope - 1): -0.244%
+   same images as a Test B run with gauge, crosshead and load
+  ran 04_index_frames.py (0.9 s)
+  ran 05_track.py (1.5 s)
+  ran 06_analyze_run.py (1.8 s)
+  [PASS] Test B via gauge column: source gauge_mm, RMSE 10.55 um
+  [PASS] beam stiffness check: 10.63 N/mm measured, 10.63 theory
+3b. Safeguards
+  ran 04_index_frames.py (0.9 s)
+  [PASS] grouping follows the run-sheet log: 63 frames assigned as logged
+  [PASS] strict grouping stops on a mismatch: exit code 1
+  [PASS] nominal plates refused as reference: exit code 1
+  ran 05_track.py (1.5 s)
+  ran 06_analyze_run.py (1.7 s)
+  [PASS] cycle without zero excluded: cycles analysed: ['1', '3']
+  ran 04_index_frames.py (0.9 s)
+  ran 05_track.py (1.5 s)
+  ran 06_analyze_run.py (1.7 s)
+4. Summary and Monte Carlo
+  ran 07_summarize.py (1.8 s)
+  ran 08_monte_carlo.py (2.6 s)
+  [PASS] spec chart: [{'setup': 'DSLR60', 'rel_bias': -0.0024, 'rel_bias_sd': 0.0, 'sigma_px': 0.0185}, {'setup': 'IPHONE5X', 'rel_bias': -0.0024, 'rel_bias_sd': 0.0, 'sigma_px': 0.0185}]
+  [PASS] Q2 uses paired runs only: 1 paired run(s), ratio 1.000 (identical images)
+  ran 08_monte_carlo.py (3.3 s)
+  [PASS] Monte Carlo sanity (DSLR 250 mm, 2 m, 5 mm): P = 1.000
+  ran 08_monte_carlo.py (2.4 s)
+  [PASS] invalid readings counted as failures: P(invalid) at 40 m, 5 mm = 0.419
+  ran 08_monte_carlo.py (2.7 s)
+  [PASS] systematic bias spread lowers P: P = 1.000 without vs 0.984 with 3% bias spread
+5. Targets and synthetic check
+  ran 00_make_targets.py (1.3 s)
+  [PASS] printed tags decode: ids [0, 1]; tag 0 edge 39.96 mm (target 40)
+  ran 01_synthetic_check.py (3.1 s)
+  [PASS] synthetic floor: RMSE 0.021 px at 139 px tag
+
+24/24 checks passed
+
+=== REGRESSION UNIT TESTS (FINAL) ===
+test_additive_error_and_weighted_dof (__main__.Regression.test_additive_error_and_weighted_dof) ... ok
+test_additive_spread_lowers_probability (__main__.Regression.test_additive_spread_lowers_probability) ... ok
+test_calibration_rejects_bad_rms_view_count_identity (__main__.Regression.test_calibration_rejects_bad_rms_view_count_identity) ... ok
+test_corrupted_image_recoverable (__main__.Regression.test_corrupted_image_recoverable) ... ok
+test_exif_keeps_valid_focal_when_time_missing (__main__.Regression.test_exif_keeps_valid_focal_when_time_missing) ... ok
+test_extra_reference_sensitivity (__main__.Regression.test_extra_reference_sensitivity) ... ok
+test_identity_mismatch (__main__.Regression.test_identity_mismatch) ... ok
+test_invalid_not_decision_flip (__main__.Regression.test_invalid_not_decision_flip) ... ok
+test_log_rejects_missing_boundary_and_row (__main__.Regression.test_log_rejects_missing_boundary_and_row) ... ok
+test_metadata_wrong_lens_missing_and_model (__main__.Regression.test_metadata_wrong_lens_missing_and_model) ... ok
+test_min_calibration_views (__main__.Regression.test_min_calibration_views) ... ok
+test_nominal_or_measured_plates_alone_not_ground_truth (__main__.Regression.test_nominal_or_measured_plates_alone_not_ground_truth) ... ok
+test_nonmonotonic_grid (__main__.Regression.test_nonmonotonic_grid) ... ok
+test_normal_offset_not_depth_difference (__main__.Regression.test_normal_offset_not_depth_difference) ... ok
+test_paired_uses_only_common_loading_states (__main__.Regression.test_paired_uses_only_common_loading_states) ... ok
+test_pooled_rmse (__main__.Regression.test_pooled_rmse) ... ok
+test_reference_baseline_and_duplicates (__main__.Regression.test_reference_baseline_and_duplicates) ... ok
+test_worst_sensitivity (__main__.Regression.test_worst_sensitivity) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.165s
+
+OK
+
+=== CLI SMOKE TESTS ===
+/tmp/v3/camera_pipeline/tests/smoke_v3.py:18: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value 'manual exclusion' has dtype incompatible with float64, please explicitly cast to a compatible dtype first.
+  p=w/'results/runs/B-2-60/DSLR/frames.csv'; f=pd.read_csv(p); f.loc[0,'use']=0; f.loc[0,'note']='manual exclusion';f.to_csv(p,index=False)
+PASS: custom data directory, index-only and manual index preserved
+PASS: missing secondary load and crosshead readings handled
+PASS: no paired runs, summary succeeds
+PASS: both rating scenarios, distinct invalid and flip rates, tag-size screening
+PASS: corrupted images / complete detection failure stop safely, stale analysis removed
+5/5 CLI smoke checks passed
